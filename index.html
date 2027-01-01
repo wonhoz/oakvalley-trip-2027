@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오크밸리 가족 여행</title>
+<meta name="claude:search" content="1박 2일 가족 스키 여행 일정표. 스키 타는 팀과 안 타는 팀의 시간대별 일정, 리프트권을 싸게 사는 방법, 천문 교실과 눈썰매, 근처 구경거리와 식당을 한 장에 정리했다. 아이보리 바탕에 틸과 코랄 포인트, 둥근 카드와 알약 칩으로 꾸민 여행 작전판.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Nanum+Gothic:wght@400;700;800&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#faf8f4,#0f1719);--paper:light-dark(#ffffff,#172226);--ink:light-dark(#1f2b2f,#e5eef0);--muted:light-dark(#66747a,#9fb0b5);
+--line:light-dark(#e8e2d7,#2a3a3f);--soft:light-dark(#f4f0e9,#1c2a2e);--dot:light-dark(#ebe5da,#1b272a);
+--teal:light-dark(#0f8a8c,#4fd1c5);--teal-l:light-dark(#ddf1ef,#173d3b);--coral:light-dark(#ff7a59,#ff8f73);--coral-l:light-dark(#ffe9e1,#3d2620);
+--yellow:#ffcf5c;--yel-l:light-dark(#fff4d6,#3a321c);--pass:light-dark(#2a8a5c,#5fcf98);--warn:light-dark(#b5761a,#e7b05a);--fail:light-dark(#d4483f,#ff7b72)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);background-image:radial-gradient(var(--dot) 1.2px,transparent 1.3px);background-size:18px 18px;color:var(--ink);font:16px/1.65 "Nanum Gothic",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1120px;margin:0 auto;padding:28px max(16px,4vw) 48px}
+h1,h2,h3{font-family:Jua,"Nanum Gothic",sans-serif;font-weight:400;line-height:1.15;margin:0}
+h1{font-size:clamp(32px,5vw,48px)}
+h2{font-size:clamp(24px,3.2vw,32px)}
+h3{font-size:20px;margin-bottom:6px}
+.num{font-family:Outfit,"Nanum Gothic",sans-serif;font-variant-numeric:tabular-nums}
+a{color:var(--teal)}
+header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center}
+.ribbon{display:inline-block;background:var(--yellow);color:#1f2b2f;font-family:Jua,sans-serif;padding:6px 16px;border-radius:999px;font-size:15px;margin-bottom:12px;box-shadow:0 2px 0 rgba(0,0,0,.08)}
+.lede{color:var(--muted);margin:10px 0 0;max-width:68ch}
+.star{width:96px;height:96px}
+.oneline{margin:22px 0;background:#0f8a8c;color:#fff;border-radius:24px;padding:16px 20px;display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap;box-shadow:0 8px 24px rgba(15,138,140,.18)}
+.oneline .bubble{background:#fff;color:#0f8a8c;font-family:Jua,sans-serif;border-radius:999px;padding:4px 14px;flex:none}
+.oneline p{margin:0;flex:1 1 300px;font-weight:700}
+.oneline em{font-style:normal;color:var(--yellow)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:18px}
+.kpi{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:14px 16px;box-shadow:0 1px 2px rgba(0,0,0,.04),0 6px 18px rgba(0,0,0,.04)}
+.kpi .l{font-size:13px;color:var(--muted);display:block}
+.kpi .v{font-family:Outfit,Jua,sans-serif;font-size:28px;font-weight:700;display:block;line-height:1.2;margin:2px 0}
+.kpi .s{font-size:13px;color:var(--muted)}
+.kpi.t .v{color:var(--teal)}.kpi.c .v{color:var(--coral)}.kpi.y .v{color:var(--warn)}.kpi.p .v{color:var(--pass)}
+details.howto{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:12px 18px;margin-bottom:26px}
+details.howto summary{cursor:pointer;font-family:Jua,sans-serif;font-size:17px;min-height:28px}
+details.howto ul{margin:8px 0 2px;padding-left:20px;color:var(--muted);font-size:15px}
+.nav{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:22px}
+.nav a{flex:none;text-decoration:none;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;color:var(--ink);min-height:40px;display:inline-flex;align-items:center}
+.nav a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+section{background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:clamp(18px,3vw,28px);margin-bottom:20px;box-shadow:0 1px 2px rgba(0,0,0,.04),0 10px 30px rgba(0,0,0,.05)}
+.eyebrow{font-size:13px;color:var(--coral);font-weight:800;margin-bottom:4px}
+.sub{color:var(--muted);margin:6px 0 14px;font-size:15px}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:18px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{background:var(--soft);font-weight:800;font-size:14px}
+tbody tr:last-child td{border-bottom:0}
+td.t{font-family:Outfit,sans-serif;font-weight:700;white-space:nowrap;color:var(--teal)}
+.lane td.ski{background:color-mix(in srgb,var(--teal-l) 55%,transparent)}
+.lane td.rest{background:color-mix(in srgb,var(--coral-l) 55%,transparent)}
+.lane td.all{background:color-mix(in srgb,var(--yel-l) 70%,transparent);text-align:center;font-weight:700}
+.chip{display:inline-block;border-radius:999px;padding:1px 9px;font-size:12px;font-weight:800;margin-left:4px;vertical-align:1px}
+.chip.must{background:var(--coral);color:#fff}.chip.rec{background:var(--teal);color:#fff}.chip.chk{background:var(--yellow);color:#1f2b2f}
+small,.fine{color:var(--muted);font-size:13px}
+.fine{margin:10px 0 0}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin:0 0 10px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:5px;vertical-align:-1px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.card{border:1px solid var(--line);border-radius:20px;padding:14px 16px;background:var(--bg)}
+.card h3{font-size:18px}
+.card .meta{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 8px}
+.card .meta span{background:var(--soft);border-radius:999px;padding:2px 10px;font-size:12.5px}
+.card p{margin:0;font-size:14.5px}
+.card.top{border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal)}
+.bars{display:grid;gap:8px;margin-top:6px}
+.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) auto;gap:10px;align-items:center;font-size:14px}
+.bar .track{background:var(--soft);border-radius:999px;height:14px;overflow:hidden}
+.bar .fill{height:100%;border-radius:999px;background:var(--teal)}
+.bar.best .fill{background:var(--coral)}
+.bar b{font-family:Outfit,sans-serif}
+.todo{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px dashed var(--line);cursor:pointer}
+.todo:last-child{border-bottom:0}
+.todo input{width:22px;height:22px;accent-color:var(--teal);flex:none;margin-top:2px}
+.todo b{display:block}
+.todo input:checked+span{opacity:.5;text-decoration:line-through}
+.unk li{margin-bottom:4px}
+footer{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+footer a{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px;text-decoration:none}
+@media(max-width:600px){table{font-size:13.5px}header{grid-template-columns:1fr}.star{width:70px;height:70px;position:absolute;right:16px;top:18px}.wrap{position:relative}.bar{grid-template-columns:1fr auto}.bar .track{grid-column:1/-1;order:3}
+.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7em;white-space:normal;color:var(--muted);font-weight:700}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.star{animation:bob 3s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-4px)}}}
+.go{display:inline-flex;align-items:center;gap:8px;background:var(--coral);color:#fff!important;text-decoration:none;font-family:Jua,sans-serif;font-size:18px;border-radius:999px;padding:12px 22px;min-height:48px;box-shadow:0 6px 16px rgba(255,122,89,.3);margin:6px 8px 6px 0}
+.go.alt{background:#0f8a8c;box-shadow:0 6px 16px rgba(15,138,140,.25)}
+.go:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.who{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 0}
+.who span{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px}
+.who span.s{background:var(--teal-l)}.who span.r{background:var(--coral-l)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:8px 0 0;display:grid;gap:8px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:32px minmax(0,1fr);gap:10px;align-items:start;font-size:15px}
+.steps li::before{content:counter(s);width:32px;height:32px;border-radius:50%;background:var(--yellow);color:#1f2b2f;font-family:Outfit,sans-serif;font-weight:700;display:grid;place-items:center}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.total{font-family:Outfit,sans-serif;font-size:30px;font-weight:700;color:var(--coral)}
+.plan-b{border:2px dashed var(--coral);border-radius:20px;padding:12px 16px;margin-top:14px;background:color-mix(in srgb,var(--coral-l) 50%,transparent)}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div>
+    <span class="ribbon">26/27 겨울 · 원주 오크밸리 · 온 가족 9명 1박 2일</span>
+    <h1>오크밸리 가족 여행 1/30~31</h1>
+    <p class="lede">토요일 낮엔 <b>스키팀</b>과 <b>쉬는 팀</b>으로 나눠 놀고, 저녁엔 온 가족 <b>천문 교실(19:00, 예약 완료)</b>. 일요일엔 다 같이 <b>눈썰매</b> 타고 점심 먹고 일찍 출발합니다. 요금 · 시간은 26/27 공식 홈페이지와 판매처 기준(1/1 확인).</p>
+    <div class="who" aria-label="누가 가나">
+      <span class="s">아빠</span><span class="s">딸</span><span class="s">동생 부부 (오전엔 쉼)</span><span class="s">동생네 아이 2 (오전 강습)</span><span class="s">할아버지 (도전?)</span><span class="r">할머니</span><span class="r">아내</span>
+    </div>
+  </div>
+  <svg class="star" viewBox="0 0 100 100" aria-hidden="true">
+    <path d="M50 6l12.6 27.4 29.9 3.3-22.3 20.3 6.2 29.5L50 71.4 23.6 86.5l6.2-29.5L7.5 36.7l29.9-3.3z" fill="#ffcf5c" stroke="#e0a92e" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="40" cy="48" r="4" fill="#1f2b2f"/><circle cx="60" cy="48" r="4" fill="#1f2b2f"/>
+    <circle cx="34" cy="57" r="4.5" fill="#ff7a59" opacity=".55"/><circle cx="66" cy="57" r="4.5" fill="#ff7a59" opacity=".55"/>
+    <path d="M42 58q8 8 16 0" fill="none" stroke="#1f2b2f" stroke-width="3" stroke-linecap="round"/>
+  </svg>
+</header>
+
+<div class="oneline"><span class="bubble">한 줄 요약!</span><p>리프트권 · 눈썰매는 <em>NOL(야놀자)에서 반값</em>(투숙객 40%보다 쌈) · 천문 교실 <em>19:00이라 저녁은 17시에</em> · 흐려서 취소되면 아빠 · 딸은 <em>야간 스키</em> · 일요일은 <em>13:30 전에 출발</em>.</p></div>
+
+<div class="kpis">
+  <div class="kpi c"><span class="l">리프트권 (NOL)</span><span class="v">33,000</span><span class="s">단일 4h · 정가 66,000 · 복합 8h 40,000</span></div>
+  <div class="kpi t"><span class="l">눈썰매 · 쿠키런 스위트랜드</span><span class="v">25,500</span><span class="s">NOL · 정가 35,000 · 10:00~17:00 한 장</span></div>
+  <div class="kpi y"><span class="l">천문 교실 (토) · 예약 완료</span><span class="v">19:00</span><span class="s">빌라 S 3층 · 약 70분 · 대인 3만 · 소인 2.6만</span></div>
+  <div class="kpi p"><span class="l">9명 예상 (강습 · 숙박 · 식사 빼고)</span><span class="v">≈ 65만</span><span class="s">리프트 · 눈썰매 · 천문 교실</span></div>
+</div>
+
+<p style="margin:0 0 18px">
+  <a class="go" href="https://nol.yanolja.com/leisure/10391917">🎟️ NOL에서 리프트권 · 눈썰매 사기</a>
+  <a class="go alt" href="https://nol.yanolja.com/leisure/brand/62">오크밸리 NOL 상품 전체</a>
+</p>
+
+<details class="howto"><summary>📖 이 작전판 읽는 법</summary>
+<ul>
+  <li>초록 칸 = 스키팀, 분홍 칸 = 쉬는 팀, 노란 칸 = 다 같이.</li>
+  <li><span class="chip must">예약</span> 미리 해야 하는 것, <span class="chip rec">추천</span> 가장 좋은 선택, <span class="chip chk">확인</span> 아직 확인 못 한 것.</li>
+  <li>차 시간은 막힘을 뺀 자동 계산값이라 지도 앱으로 한 번 더 보세요. 맨 아래에 ‘확인 못 한 것’을 모았습니다.</li>
+</ul></details>
+
+<nav class="nav" aria-label="섹션">
+  <a href="#d1">1/30 토 일정</a><a href="#d2">1/31 일 일정</a><a href="#gp">할아버지 스키</a><a href="#lift">표 · 비용</a><a href="#spots">쉬는 팀 갈 곳</a><a href="#food">식당</a><a href="#todo">예약 체크</a><a href="#unk">확인 못 한 것</a>
+</nav>
+
+<section id="d1" aria-labelledby="h-d1">
+  <div class="eyebrow">첫째 날 · 토요일</div>
+  <h2 id="h-d1">1/30(토) — 두 팀으로 나눴다가 저녁에 모이기</h2>
+  <p class="sub">동생네 아이들 09:30 강습 → 30분 전(09:00)까지 스키하우스(C동 1층) 접수처에서 BIB를 받아야 해서, 서울에서 06:45쯤 출발(약 1시간 30분)합니다.</p>
+  <div class="legend"><span><i style="background:var(--teal-l)"></i>스키팀</span><span><i style="background:var(--coral-l)"></i>쉬는 팀</span><span><i style="background:var(--yel-l)"></i>다 같이</span></div>
+  <div class="tbl">
+    <table class="lane stack">
+      <thead><tr><th>시각</th><th>스키팀 (아빠 · 딸 · 동생네 · 할아버지?)</th><th>쉬는 팀 (할머니 · 아내 · 오전엔 동생 부부)</th></tr></thead>
+      <tbody>
+        <tr><td class="t">06:45</td><td class="all" colspan="2">서울 출발 → 08:20쯤 도착 · 주차는 힐스빌리지(스키장 쪽)</td></tr>
+        <tr><td class="t">08:30</td><td class="ski">종합 매표소(타워C B1) 키오스크에서 NOL 바코드로 <b>오늘 표를 한꺼번에</b> 발권 · 아이들 강습 접수(09:00까지)</td><td class="rest">포레스트(타워C 로비층)에서 느긋하게 아침</td></tr>
+        <tr><td class="t">09:00~12:00</td><td class="ski"><b>아빠 · 딸 자유 스키</b> — 오전이 가장 한산 · 09:30~12:00 아이들 강습<br>할아버지가 해 보기로 하면 09:30~11:00 아빠랑 초급 슬로프(아래 ‘할아버지 스키’)</td><td class="rest"><b>A(리조트 안)</b> 오크 카페(타워C B1, 스키장이 보임)에서 아이들 · 할아버지 구경 → 산책로 ‘숨길’(1.5km 평지) → 11:00 볼링 한 게임<br><b>B(나가 보기)</b> 여주 신륵사(차 35분, 평탄한 길) → 남한강 보며 카페</td></tr>
+        <tr><td class="t">12:00~13:00</td><td class="all" colspan="2">다 같이 점심 — 카페테리아 · 라멘 앤 돈카츠(타워C B1) 또는 포레스트</td></tr>
+        <tr><td class="t">13:00~16:30</td><td class="ski"><b>온 스키팀 같이</b> — 동생 부부 합류(오후권 13~17) · 아이들은 강습 뒤 오후권 · 16:30 전에 정리</td><td class="rest"><b>사우나</b>(타워D, 투숙객 30%) → 스타벅스(빌리지센터) · 마사지(뷰티힐, 토 11~20시)<br>또는 원주 한지테마파크(차 30분, 실내) · 여주 아울렛(차 47분)</td></tr>
+        <tr><td class="t">16:30~17:00</td><td class="all" colspan="2">체크인 · 씻기 (17:00~18:30은 슬로프 정설 시간)</td></tr>
+        <tr><td class="t">17:00~18:15</td><td class="all" colspan="2"><b>이른 저녁</b> — 더 밸리 키친 실내 바베큐(토 17~21시, 밸리빌리지 = 천문 교실 쪽) 또는 포레스트(전골 · 단품)</td></tr>
+        <tr><td class="t">18:30</td><td class="all" colspan="2">빌라 S로 이동(힐스빌리지에서 차 약 10분) → 3층 접수처 · 따뜻한 옷 · 불빛 나는 신발 · 레이저 금지</td></tr>
+        <tr><td class="t">19:00~20:10</td><td class="all" colspan="2"><b>천문 교실</b> <span class="chip rec">예약 완료</span> — 약 70분, 야외 관측 포함 · 대인 30,000 · 소인 26,000</td></tr>
+        <tr><td class="t">20:30</td><td class="all" colspan="2">숙소로 → 일찍 자기 (다음 날 눈썰매)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="plan-b">
+    <h3>☁️ 천문 교실이 날씨로 취소되면 → 아빠 · 딸은 야간 스키</h3>
+    <p style="margin:0;font-size:15px">관측이 어려우면 <b>시작 1시간 전(18시쯤) 문자</b>가 오고 천문 교실 요금은 전액 환불됩니다. 그러면 아빠 · 딸은 <b>야간권 18:30~23:00</b>(토요일 연장, NOL 단일 33,000 × 2)으로 타고, 나머지는 숙소 · 사우나 · 볼링(토 23시까지). 야간 발권은 매표소 18:00~21:00(연장일 22:00)라 문자를 받고 NOL에서 사서 바로 발권하면 됩니다. 미리 사 두고 안 쓰면 NOL에서 100% 환불도 됩니다.</p>
+  </div>
+  <p class="fine">⚠ 매표소는 <b>16:30~18:00엔 발권이 안 됩니다</b>(주간 08:30~16:30 · 야간 18:00~21:00). 아이들 오후권까지 아침에 한꺼번에 뽑아 두세요.</p>
+</section>
+
+<section id="d2" aria-labelledby="h-d2">
+  <div class="eyebrow">둘째 날 · 일요일</div>
+  <h2 id="h-d2">1/31(일) — 눈썰매 → 점심 → 13:30 출발</h2>
+  <p class="sub">일요일 오후엔 광주원주 · 영동고속도로 상행이 15시쯤부터 막힙니다. 눈썰매를 10시 개장에 맞춰 가서 점심까지 먹고 바로 출발하면 정체 전에 빠져나갑니다.</p>
+  <div class="tbl">
+    <table class="lane stack">
+      <thead><tr><th>시각</th><th>할 일</th><th>메모</th></tr></thead>
+      <tbody>
+        <tr><td class="t">07:30</td><td class="all">조식 — 포레스트 뷔페(07:30~10:30, 대인 29,000 · 소인 17,000)</td><td>또는 GS25 · 카페로 가볍게</td></tr>
+        <tr><td class="t">09:30</td><td class="all">짐 정리 · 체크아웃(숙소에 시간 확인) · 짐은 차에</td><td>스키는 차에 싣고 눈썰매 복장으로</td></tr>
+        <tr><td class="t">10:00~12:30</td><td class="all"><b>쿠키런 스위트랜드 눈썰매</b> — 한 장으로 10:00~17:00, 안의 놀이시설 무료</td><td>NOL 25,500 <span class="chip rec">추천</span> · 투숙객 20% = 28,000 · 할머니 · 할아버지는 안 타면 표 없이 카페에서</td></tr>
+        <tr><td class="t">12:30~13:20</td><td class="all">점심 — 카페테리아 · 노브랜드버거 · 라멘 앤 돈카츠(타워C B1)</td><td>12시 전후가 붐비니 12:30</td></tr>
+        <tr><td class="t">13:30</td><td class="all">출발 → 15:00쯤 서울</td><td>늦어지면 차라리 저녁 먹고 20시 이후 출발</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="gp" aria-labelledby="h-gp">
+  <div class="eyebrow">할아버지 설득 작전</div>
+  <h2 id="h-gp">할아버지 스키 맛보기</h2>
+  <p class="sub">작년 곤지암에서 넘어지고 일어나기가 힘드셨던 게 걱정이시라, <b>“부담 없이 한 시간만”</b>으로 권해 보세요. 오크밸리가 곤지암보다 얼마나 완만한지 비교한 자료는 찾지 못했어요. 그래서 경사 대신 <b>안전하게 타는 방법</b>을 정리했습니다.</p>
+  <div class="two">
+    <div class="card top">
+      <h3>이렇게 하면 부담이 적어요</h3>
+      <ol class="steps">
+        <li><span><b>오전 09:30~11:00</b> — 슬로프가 가장 한산하고 눈이 단단할 때. 힘들면 11시에 바로 끝.</span></li>
+        <li><span><b>초급 슬로프만</b> — 아빠가 바로 옆(아래쪽)에서 같이. 리프트 타기 전에 평지에서 멈추기(A자)부터 10분.</span></li>
+        <li><span><b>오전 단일권 리프트+렌탈 세트</b> NOL 47,000 — 4시간짜리라 1시간만 타고 그만둬도 덜 아까움. 헬멧 꼭.</span></li>
+        <li><span><b>쉬는 팀과 합류</b> — 그만두면 오크 카페 · 사우나로. 억지로 오후까지 안 타기.</span></li>
+      </ol>
+    </div>
+    <div class="card">
+      <h3>넘어졌을 때 쉽게 일어나는 법</h3>
+      <ol class="steps">
+        <li><span>두 스키를 나란히 모아 <b>경사에 가로로</b>(산 아래를 보지 않게) 놓기 — 그래야 미끄러지지 않아요.</span></li>
+        <li><span>엉덩이를 스키 쪽으로 바짝 당겨 <b>스키 위쪽(산 쪽)</b>에 앉은 자세 만들기.</span></li>
+        <li><span>산 쪽 손으로 눈을 짚거나 <b>폴 두 개를 모아 세워</b> 짚고, 무릎을 스키 위로 밀며 일어나기.</span></li>
+        <li><span>그래도 안 되면 <b>바인딩을 풀고</b> 일어나서 다시 끼기 — 제일 쉽고, 부끄러운 게 아니에요.</span></li>
+      </ol>
+    </div>
+  </div>
+  <p class="fine">강습을 받고 싶으시면 공식 일반 강습(만 16세 이상)을 네이버 스마트플레이스에서 예약합니다(요금은 공식 페이지 확인). 강습에는 리프트 · 렌탈이 들어 있어요.</p>
+</section>
+
+<section id="lift" aria-labelledby="h-lift">
+  <div class="eyebrow">돈 아끼기</div>
+  <h2 id="h-lift">표 사는 법 · 9명 예상 비용</h2>
+  <p class="sub">오크밸리는 <b>대인 · 소인 · 주중 · 주말 정가가 같고</b>, 권종이 시간대로 나뉩니다: 오전 09~13 · 오후 13~17 · 야간 18:30~23(토) = 단일 66,000 / 주간 09~17 · 오야 13~23 = 복합 80,000. 곤지암과 달리 강습생 리프트 할인은 없지만, <b>공식 강습 상품엔 강습 시간 동안의 리프트 · 렌탈이 들어 있습니다</b>.</p>
+  <h3>복합 주간권(정가 80,000) 한 장 값 비교</h3>
+  <div class="bars" id="bars"></div>
+  <p class="fine">렌탈샵 값은 장비 · 의류를 같이 빌릴 때 기준(블로그 12/31). 투숙객 할인은 “객실 1실당 1일 4매 · 예약 확인증 지참”, 제휴카드는 신한 · NH농협 · 우리 · 토스 페이스페이(본인 포함 4인). 쿠팡 · 클룩 · 여기어때에선 오크밸리 26/27 리프트 상품을 못 찾았습니다.</p>
+  <div class="tbl" style="margin-top:14px">
+    <table class="stack">
+      <thead><tr><th>누가</th><th>무엇</th><th>어디서</th><th>금액</th></tr></thead>
+      <tbody id="costRows"></tbody>
+    </table>
+  </div>
+  <p style="margin:12px 0 0">합계 <span class="total" id="costTotal"></span> <small>(할아버지 스키 +47,000 · 야간 스키 대안 +66,000은 따로 · 동생네 아이 강습비 · 숙박 · 식사 빼고)</small></p>
+  <p style="margin:12px 0 0"><a class="go" href="https://nol.yanolja.com/leisure/10391917">🎟️ NOL 리프트권 · 세트권 · 눈썰매 입장권</a></p>
+  <p class="fine">NOL 상품 ‘26/27 오크밸리 스키 리프트권/장비렌탈 세트권/눈놀이동산 입장권’ — 안 쓰면 100% 환불, 스키하우스 무인 키오스크에서 바코드로 발권. 동생네 아이들 강습이 공식 ‘프리미엄 키즈 2.5시간 오전’(09:30~12:00)이면 2:1 210,000 · 1:1 280,000(1인, 리프트 · 렌탈 포함).</p>
+</section>
+
+<section id="spots" aria-labelledby="h-spots">
+  <div class="eyebrow">스키 안 타는 팀</div>
+  <h2 id="h-spots">할머니 · 아내가 갈 만한 곳</h2>
+  <p class="sub">뮤지엄 SAN과 소금산은 할머니 · 할아버지가 이미 다녀오셔서(할아버지는 뮤지엄 SAN이 별로셨다고) 뒤로 뺐습니다. 리조트 안 산책로는 대부분 겨울(11~3월)에 닫고, ‘숨길’ 산책로와 조각공원 · 전망대만 열려 있어요.</p>
+  <div class="cards" id="spotCards"></div>
+</section>
+
+<section id="food" aria-labelledby="h-food">
+  <div class="eyebrow">먹기</div>
+  <h2 id="h-food">리조트 안 식당</h2>
+  <div class="tbl">
+    <table class="stack">
+      <thead><tr><th>식당</th><th>어디</th><th>시간</th><th>언제 쓰면 좋은지</th></tr></thead>
+      <tbody id="foodRows"></tbody>
+    </table>
+  </div>
+  <p class="fine">포레스트 조식 시간은 공식(07:30~10:30)과 숙소 판매 페이지(토 · 일 07:00~11:00)가 다릅니다. 근처 맛집 후보: 만나정 오크밸리 본점(연잎밥정식, 2인 이상) · 소금산막국수 — 영업시간은 확인 못 했습니다.</p>
+</section>
+
+<section id="todo" aria-labelledby="h-todo">
+  <div class="eyebrow">미리 할 것</div>
+  <h2 id="h-todo">예약 · 준비 체크</h2>
+  <div id="todoList"></div>
+  <p class="fine">체크 표시는 보고 있는 기기에만 저장됩니다.</p>
+</section>
+
+<section id="unk" aria-labelledby="h-unk">
+  <div class="eyebrow">정직하게</div>
+  <h2 id="h-unk">확인 못 한 것</h2>
+  <ul class="unk">
+    <li>오크밸리 슬로프가 곤지암보다 얼마나 완만한지 — 직접 비교한 자료를 못 찾음</li>
+    <li>1/31(일) 야간 23:00 연장 여부 — 요금표는 “주말 23:00”, 매표소 공지는 “금 · 토만” (우리 일정엔 영향 없음)</li>
+    <li>사우나 마감(21시 vs 22시) · 찜질방은 못 찾음 · 눈썰매 키 제한</li>
+    <li>네이버 예약 리프트 가격(자동 읽기 막힘) · 렌탈샵에서 리프트만 살 수 있는지 · 일반 강습 요금</li>
+    <li>원주 레일파크 26/27 시간 · 요금(033-733-6600) · 나오라쇼는 겨울엔 안 하는 것으로 보임</li>
+    <li>차 시간은 막힘을 뺀 자동 계산값 — 출발 전날 지도 앱 ‘도착 시간 설정’으로 다시 보기</li>
+  </ul>
+</section>
+
+<footer>
+  <a href="https://nol.yanolja.com/leisure/10391917">NOL 리프트 · 눈썰매</a>
+  <a href="https://www.oakvalley.co.kr/ski/introduction/charge-info">오크밸리 리프트 요금</a>
+  <a href="https://www.oakvalley.co.kr/ski/introduction/charge">스키&amp;보드스쿨</a>
+  <a href="https://www.oakvalley.co.kr/ski/snow-park">쿠키런 스위트랜드</a>
+  <a href="https://mom-mom.net/travel/places/6a44de1537ec36af4ebcfbf7">천문 교실 안내</a>
+  <a href="https://www.ktriptips.com/kor/tourspot/128926">신륵사</a>
+  <a href="https://www.museumsan.org/">뮤지엄 SAN</a>
+</footer>
+</div>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const won=n=>n.toLocaleString('ko-KR');
+const bars=[['정가',80000,''],['투숙객 주말 40%',48000,''],['제휴카드 주말 30%',56000,''],['렌탈샵 패키지(장비 같이)',37000,''],['NOL 50%',40000,'best']];
+document.getElementById('bars').innerHTML=bars.map(([n,v,k])=>`<div class="bar ${k}"><span>${esc(n)}</span><div class="track"><div class="fill" style="width:${v/800}%"></div></div><b>${won(v)}</b></div>`).join('');
+
+const cost=[
+  ['아빠 · 딸 (장비 있음)','복합 주간권 09~17','NOL',40000,2],
+  ['동생 부부','오후권 13~17','NOL (장비가 없으면 리프트+렌탈 세트 47,000)',33000,2],
+  ['동생네 아이 2','오후권 13~17 (오전은 강습에 포함)','NOL',33000,2],
+  ['7명 (할머니 · 할아버지 빼고)','눈썰매 입장권','NOL',25500,7],
+  ['대인 6','천문 교실','예약 완료',30000,6],
+  ['소인 3','천문 교실','예약 완료',26000,3]
+];
+let tot=0;
+document.getElementById('costRows').innerHTML=cost.map(([w,what,where,p,n])=>{tot+=p*n;return `<tr><td><b>${esc(w)}</b></td><td>${esc(what)}</td><td>${esc(where)}</td><td class="num">${won(p)} × ${n} = ${won(p*n)}</td></tr>`}).join('');
+document.getElementById('costTotal').textContent=won(tot)+'원';
+
+const spots=[
+  {n:'산책로 ‘숨길’ · 소나타 오브 라이트',top:1,m:['빌리지센터','실외 · 평지','일출~22:00 조명'],p:'약 1.5km. 겨울에도 여는 몇 안 되는 산책로. 해 진 뒤엔 조명 산책 — 천문 교실 가기 전에 잠깐 걸어도 좋아요.'},
+  {n:'사우나',top:1,m:['타워D 로비층','실내','07:00~21:00(입장 20:00)'],p:'대인 18,000 · 소인 13,000 · 투숙객은 객실 정원만큼 30%. 오후에 몸 녹이기. 마감 시간은 자료마다 21시 / 22시로 달라요.'},
+  {n:'오크 카페 · 스타벅스',top:1,m:['리조트 안','실내'],p:'오크 카페(타워C B1, 스키장이 보임, 10:00~19:00) — 아이들 강습 · 할아버지 도전을 보면서 쉬기. 스타벅스(빌리지센터 1층, 토 07:30~22:00).'},
+  {n:'볼링장 · 마사지',m:['리조트 안','실내'],p:'볼링장 토 · 일 11:00~23:00 · 뷰티힐 마사지(빌리지센터 1층, 금~일 11:00~20:00) · 노래방 · 실내수영장(10:00~18:00, 35,000).'},
+  {n:'신륵사 (여주)',m:['차 약 35분','실외 · 평탄','08:00~18:00 · 무휴 · 무료'],p:'남한강 옆 절. 주차장에서 약 5분, 경사가 거의 없는 길이라 어르신도 편해요. 오전 나들이 후보.'},
+  {n:'원주 한지테마파크',m:['차 약 30분','실내','09:00~18:00 · 월 휴무'],p:'한지 전시 · 체험. 입장료는 자료마다 무료 / 2,000원으로 달라 확인 필요. 오후에 추우면.'},
+  {n:'여주 프리미엄 아울렛',m:['차 약 47분','실외형 쇼핑','토 10:30~21:00'],p:'40분이 넘지만 쇼핑을 좋아하면. 걷는 거리가 길어 중간에 카페 휴식.'},
+  {n:'원주 레일파크 (간현)',m:['차 약 20분','실외'],p:'예전 자료 기준 09:30~16:00 · 2인 38,000. 26/27 시간 · 요금은 확인 못 함(033-733-6600).'},
+  {n:'이미 다녀온 곳',m:['참고'],p:'뮤지엄 SAN(리조트 안, 월 휴관, 기본 23,000 · 경로 20%) — 아내가 안 가 봤다면 후보. 소금산 그랜드밸리(차 20분, 출렁다리 · 계단 많음).'}
+];
+document.getElementById('spotCards').innerHTML=spots.map(s=>`<div class="card ${s.top?'top':''}"><h3>${esc(s.n)}${s.top?' <span class="chip rec">추천</span>':''}</h3><div class="meta">${s.m.map(x=>`<span>${esc(x)}</span>`).join('')}</div><p>${esc(s.p)}</p></div>`).join('');
+
+const food=[
+  ['포레스트','힐스 타워C 로비층','조식 07:30~10:30 · 점심 11:30~14:30 · 저녁 16:00~21:00(토)','토 아침 · 토 이른 저녁(전골) · 일 조식 뷔페'],
+  ['더 밸리 키친','밸리빌리지 빌리지센터 2층','조식 07:00~12:00 · 실내 바베큐 금 · 토 17:00~21:00','토 17시 바베큐 → 천문 교실(빌라 S)과 같은 쪽'],
+  ['효자동 설렁탕','밸리빌리지','10:00~20:00(L.O 19:30)','어르신 입맛 저녁'],
+  ['카페테리아','타워C B1','10:00~18:30','스키하우스 점심(김치찌개 · 왕돈까스 · 짜장면)'],
+  ['라멘 앤 돈카츠','타워C B1','10:00~21:00','점심 · 야간 스키 전 간식'],
+  ['노브랜드버거 · 파파존스','타워C B1','10:00~22:00 · 11:00~22:00','아이들 간식 · 일요일 점심'],
+  ['피오레토(이탈리안)','성문안CC · 뮤지엄 SAN 근처','런치 11:00~14:30 · 디너 17:00~21:00','쉬는 팀 점심(네이버 예약)']
+];
+document.getElementById('foodRows').innerHTML=food.map(r=>`<tr>${r.map((c,i)=>`<td>${i?esc(c):'<b>'+esc(c)+'</b>'}</td>`).join('')}</tr>`).join('');
+
+const todos=[
+  ['t1','완료','천문 교실 예약 (1/30 19:00)','대인 30,000 · 소인 26,000 · 흐리면 1시간 전 문자 → 전액 환불 · 문의 033-730-3773'],
+  ['t2','지금','동생네 아이들 강습 예약 확인','네이버 스마트플레이스 · 09:30 오전 · 환불은 4일 전(1/26)까지 100%'],
+  ['t3','1주 전','NOL에서 리프트권 · 눈썰매 구매','아빠 · 딸 복합 40,000 · 오후권 33,000 × 4 · 스위트랜드 25,500 × 7 · 안 쓰면 100% 환불'],
+  ['t7','1주 전','할아버지 스키 여부 정하기','하시면 오전 리프트+렌탈 세트 47,000(NOL) · 헬멧'],
+  ['t8','당일 18시','천문 교실 취소 문자 오면','아빠 · 딸 NOL 야간권 33,000 × 2 → 매표소 18:00~21:00 발권 → 18:30~23:00'],
+  ['t5','전날','날씨 · 차 시간 확인','눈 예보면 출발 시간 조정 · 지도 앱 ‘도착 08:30’'],
+  ['t6','짐','따뜻한 옷 · 핫팩 · 숙소 예약 확인증','천문 교실은 야외 관측 · 투숙객 할인은 확인증 필수']
+];
+let done={};try{done=JSON.parse(localStorage.getItem('oak-todo-v1')||'{}')}catch(e){}
+if(!('t1' in done))done.t1=true;
+const tl=document.getElementById('todoList');
+tl.innerHTML=todos.map(([id,w,b,s])=>`<label class="todo"><input type="checkbox" id="${id}" ${done[id]?'checked':''}><span><b>${esc(w)} · ${esc(b)}</b><small>${esc(s)}</small></span></label>`).join('');
+tl.addEventListener('change',e=>{done[e.target.id]=e.target.checked;try{localStorage.setItem('oak-todo-v1',JSON.stringify(done))}catch(err){}});
+}
+</script>
+</body>
+</html>
