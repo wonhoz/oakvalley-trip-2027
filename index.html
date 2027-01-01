@@ -2,8 +2,8 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>오크밸리 가족 여행</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -127,9 +127,9 @@ footer a{background:var(--paper);border:1px solid var(--line);border-radius:999p
 
 <div class="kpis">
   <div class="kpi c"><span class="l">리프트권 (NOL)</span><span class="v">33,000</span><span class="s">단일 4h · 정가 66,000 · 복합 8h 40,000</span></div>
-  <div class="kpi t"><span class="l">눈썰매 · 쿠키런 스위트랜드</span><span class="v">25,500</span><span class="s">NOL · 정가 35,000 · 10:00~17:00 한 장</span></div>
+  <div class="kpi t"><span class="l">눈썰매 · 쿠키런 스위트랜드</span><span class="v">24,500</span><span class="s">신한카드 현장 30% (카드 1장에 4명) · 나머지는 NOL 25,500 · 정가 35,000</span></div>
   <div class="kpi y"><span class="l">천문 교실 (토) · 예약 완료</span><span class="v">19:00</span><span class="s">빌라 S 3층 · 약 70분 · 대인 3만 · 소인 2.6만</span></div>
-  <div class="kpi p"><span class="l">9명 예상 (강습 · 숙박 · 식사 빼고)</span><span class="v">≈ 65만</span><span class="s">리프트 · 눈썰매 · 천문 교실</span></div>
+  <div class="kpi p"><span class="l">9명 예상 (강습 · 숙박 · 식사 빼고)</span><span class="v">≈ 64만</span><span class="s">리프트 · 눈썰매 · 천문 교실</span></div>
 </div>
 
 <p style="margin:0 0 18px">
@@ -187,7 +187,7 @@ footer a{background:var(--paper);border:1px solid var(--line);border-radius:999p
       <tbody>
         <tr><td class="t">07:30</td><td class="all">조식 — 포레스트 뷔페(07:30~10:30, 대인 29,000 · 소인 17,000)</td><td>또는 GS25 · 카페로 가볍게</td></tr>
         <tr><td class="t">09:30</td><td class="all">짐 정리 · 체크아웃(숙소에 시간 확인) · 짐은 차에</td><td>스키는 차에 싣고 눈썰매 복장으로</td></tr>
-        <tr><td class="t">10:00~12:30</td><td class="all"><b>쿠키런 스위트랜드 눈썰매</b> — 한 장으로 10:00~17:00, 안의 놀이시설 무료</td><td>NOL 25,500 <span class="chip rec">추천</span> · 투숙객 20% = 28,000 · 할머니 · 할아버지는 안 타면 표 없이 카페에서</td></tr>
+        <tr><td class="t">10:00~12:30</td><td class="all"><b>쿠키런 스위트랜드 눈썰매</b> — 한 장으로 10:00~17:00, 안의 놀이시설 무료</td><td>신한카드 현장 결제 24,500 <span class="chip rec">추천</span> (주말 30%, 카드 1장에 최대 4명) · 나머지는 NOL 25,500 · 투숙객 20% = 28,000 · 할머니 · 할아버지는 안 타면 표 없이 카페에서</td></tr>
         <tr><td class="t">12:30~13:20</td><td class="all">점심 — 카페테리아 · 노브랜드버거 · 라멘 앤 돈카츠(타워C B1)</td><td>12시 전후가 붐비니 12:30</td></tr>
         <tr><td class="t">13:30</td><td class="all">출발 → 15:00쯤 서울</td><td>늦어지면 차라리 저녁 먹고 20시 이후 출발</td></tr>
       </tbody>
@@ -301,7 +301,8 @@ const cost=[
   ['아빠 · 딸 (장비 있음)','복합 주간권 09~17','NOL',40000,2],
   ['동생 부부','오후권 13~17','NOL (장비가 없으면 리프트+렌탈 세트 47,000)',33000,2],
   ['동생네 아이 2','오후권 13~17 (오전은 강습에 포함)','NOL',33000,2],
-  ['7명 (할머니 · 할아버지 빼고)','눈썰매 입장권','NOL',25500,7],
+  ['4명 (신한카드 1장)','눈썰매 입장권','신한카드 현장 30% (없으면 NOL 25,500)',24500,4],
+  ['나머지 3명','눈썰매 입장권','NOL',25500,3],
   ['대인 6','천문 교실','예약 완료',30000,6],
   ['소인 3','천문 교실','예약 완료',26000,3]
 ];
@@ -336,7 +337,7 @@ document.getElementById('foodRows').innerHTML=food.map(r=>`<tr>${r.map((c,i)=>`<
 const todos=[
   ['t1','완료','천문 교실 예약 (1/30 19:00)','대인 30,000 · 소인 26,000 · 흐리면 1시간 전 문자 → 전액 환불 · 문의 033-730-3773'],
   ['t2','지금','동생네 아이들 강습 예약 확인','네이버 스마트플레이스 · 09:30 오전 · 환불은 4일 전(1/26)까지 100%'],
-  ['t3','1주 전','NOL에서 리프트권 · 눈썰매 구매','아빠 · 딸 복합 40,000 · 오후권 33,000 × 4 · 스위트랜드 25,500 × 7 · 안 쓰면 100% 환불'],
+  ['t3','1주 전','NOL에서 리프트권 · 눈썰매 구매','아빠 · 딸 복합 40,000 · 오후권 33,000 × 4 · 스위트랜드 25,500 × 3 (4명은 당일 신한카드 현장 24,500) · 안 쓰면 100% 환불'],
   ['t7','1주 전','할아버지 스키 여부 정하기','하시면 오전 리프트+렌탈 세트 47,000(NOL) · 헬멧'],
   ['t8','당일 18시','천문 교실 취소 문자 오면','아빠 · 딸 NOL 야간권 33,000 × 2 → 매표소 18:00~21:00 발권 → 18:30~23:00'],
   ['t5','전날','날씨 · 차 시간 확인','눈 예보면 출발 시간 조정 · 지도 앱 ‘도착 08:30’'],
