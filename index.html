@@ -3,17 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>오크밸리 가족 여행</title>
-<meta name="claude:search" content="1박 2일 가족 스키 여행 일정표. 스키 타는 팀과 안 타는 팀의 시간대별 일정, 리프트권을 싸게 사는 방법, 천문 교실과 눈썰매, 근처 구경거리와 식당을 한 장에 정리했다. 아이보리 바탕에 틸과 코랄 포인트, 둥근 카드와 알약 칩으로 꾸민 여행 작전판.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jua&family=Nanum+Gothic:wght@400;700;800&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;
+:root{color-scheme:light dark;--bg:#faf8f4;--paper:#fff;--ink:#1f2b2f;--muted:#66747a;--line:#e8e2d7;--soft:#f4f0e9;--dot:#ebe5da;--teal:#0f8a8c;--teal-l:#ddf1ef;--coral:#ff7a59;--coral-l:#ffe9e1;--yellow:#ffcf5c;--yel-l:#fff4d6;--pass:#2a8a5c;--warn:#b5761a;--fail:#d4483f}
+@supports (color:light-dark(red,red)){:root{
 --bg:light-dark(#faf8f4,#0f1719);--paper:light-dark(#ffffff,#172226);--ink:light-dark(#1f2b2f,#e5eef0);--muted:light-dark(#66747a,#9fb0b5);
 --line:light-dark(#e8e2d7,#2a3a3f);--soft:light-dark(#f4f0e9,#1c2a2e);--dot:light-dark(#ebe5da,#1b272a);
 --teal:light-dark(#0f8a8c,#4fd1c5);--teal-l:light-dark(#ddf1ef,#173d3b);--coral:light-dark(#ff7a59,#ff8f73);--coral-l:light-dark(#ffe9e1,#3d2620);
---yellow:#ffcf5c;--yel-l:light-dark(#fff4d6,#3a321c);--pass:light-dark(#2a8a5c,#5fcf98);--warn:light-dark(#b5761a,#e7b05a);--fail:light-dark(#d4483f,#ff7b72)}
+--yellow:#ffcf5c;--yel-l:light-dark(#fff4d6,#3a321c);--pass:light-dark(#2a8a5c,#5fcf98);--warn:light-dark(#b5761a,#e7b05a);--fail:light-dark(#d4483f,#ff7b72)}}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:20px}
@@ -58,7 +59,7 @@ td.t{font-family:Outfit,sans-serif;font-weight:700;white-space:nowrap;color:var(
 .lane td.rest{background:color-mix(in srgb,var(--coral-l) 55%,transparent)}
 .lane td.all{background:color-mix(in srgb,var(--yel-l) 70%,transparent);text-align:center;font-weight:700}
 .chip{display:inline-block;border-radius:999px;padding:1px 9px;font-size:12px;font-weight:800;margin-left:4px;vertical-align:1px}
-.chip.must{background:var(--coral);color:#fff}.chip.rec{background:var(--teal);color:#fff}.chip.chk{background:var(--yellow);color:#1f2b2f}
+.chip.must{background:#ff7a59;color:#1f2b2f}.chip.rec{background:#0f8a8c;color:#fff}.chip.chk{background:var(--yellow);color:#1f2b2f}
 small,.fine{color:var(--muted);font-size:13px}
 .fine{margin:10px 0 0}
 .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin:0 0 10px}
@@ -84,11 +85,11 @@ small,.fine{color:var(--muted);font-size:13px}
 .unk li{margin-bottom:4px}
 footer{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 footer a{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px;text-decoration:none}
-@media(max-width:600px){table{font-size:13.5px}header{grid-template-columns:1fr}.star{width:70px;height:70px;position:absolute;right:16px;top:18px}.wrap{position:relative}.bar{grid-template-columns:1fr auto}.bar .track{grid-column:1/-1;order:3}
+@media(max-width:600px){table{font-size:13.5px}.ribbon{margin-right:80px}.stack td.all{text-align:start}header{grid-template-columns:1fr}.star{width:70px;height:70px;position:absolute;right:16px;top:18px}.wrap{position:relative}.bar{grid-template-columns:1fr auto}.bar .track{grid-column:1/-1;order:3}
 .stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7em;white-space:normal;color:var(--muted);font-weight:700}.stack td:empty{display:none}}
 @media(prefers-reduced-motion:no-preference){.star{animation:bob 3s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-4px)}}}
-.go{display:inline-flex;align-items:center;gap:8px;background:var(--coral);color:#fff!important;text-decoration:none;font-family:Jua,sans-serif;font-size:18px;border-radius:999px;padding:12px 22px;min-height:48px;box-shadow:0 6px 16px rgba(255,122,89,.3);margin:6px 8px 6px 0}
-.go.alt{background:#0f8a8c;box-shadow:0 6px 16px rgba(15,138,140,.25)}
+.go{display:inline-flex;align-items:center;gap:8px;background:#ff7a59;color:#1f2b2f!important;text-decoration:none;font-family:Jua,sans-serif;font-size:18px;border-radius:999px;padding:12px 22px;min-height:48px;box-shadow:0 6px 16px rgba(255,122,89,.3);margin:6px 8px 6px 0}
+.go.alt{background:#0f8a8c;color:#fff!important;box-shadow:0 6px 16px rgba(15,138,140,.25)}
 .go:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
 .who{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 0}
 .who span{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px}
@@ -100,7 +101,7 @@ footer a{background:var(--paper);border:1px solid var(--line);border-radius:999p
 .total{font-family:Outfit,sans-serif;font-size:30px;font-weight:700;color:var(--coral)}
 .plan-b{border:2px dashed var(--coral);border-radius:20px;padding:12px 16px;margin-top:14px;background:color-mix(in srgb,var(--coral-l) 50%,transparent)}
 </style>
-<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.colSpan>1?'다 같이':(c.closest('table').rows[0].cells[i]?.textContent||'')}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <div class="wrap">
@@ -227,7 +228,7 @@ footer a{background:var(--paper);border:1px solid var(--line);border-radius:999p
   <p class="sub">오크밸리는 <b>대인 · 소인 · 주중 · 주말 정가가 같고</b>, 권종이 시간대로 나뉩니다: 오전 09~13 · 오후 13~17 · 야간 18:30~23(토) = 단일 66,000 / 주간 09~17 · 오야 13~23 = 복합 80,000. 곤지암과 달리 강습생 리프트 할인은 없지만, <b>공식 강습 상품엔 강습 시간 동안의 리프트 · 렌탈이 들어 있습니다</b>.</p>
   <h3>복합 주간권(정가 80,000) 한 장 값 비교</h3>
   <div class="bars" id="bars"></div>
-  <p class="fine">렌탈샵 값은 장비 · 의류를 같이 빌릴 때 기준(블로그 12/31). 투숙객 할인은 “객실 1실당 1일 4매 · 예약 확인증 지참”, 제휴카드는 신한 · NH농협 · 우리 · 토스 페이스페이(본인 포함 4인). 쿠팡 · 클룩 · 여기어때에선 오크밸리 26/27 리프트 상품을 못 찾았습니다.</p>
+  <p class="fine">렌탈샵 값은 그 가게에서 장비 · 의류를 같이 빌릴 때만이라(렌탈비 따로), 장비가 있는 아빠 · 딸은 NOL이 가장 쌉니다(블로그 12/31). 투숙객 할인은 “객실 1실당 1일 4매 · 예약 확인증 지참”, 제휴카드는 신한 · NH농협 · 우리 · 토스 페이스페이(본인 포함 4인). 쿠팡 · 클룩 · 여기어때에선 오크밸리 26/27 리프트 상품을 못 찾았습니다.</p>
   <div class="tbl" style="margin-top:14px">
     <table class="stack">
       <thead><tr><th>누가</th><th>무엇</th><th>어디서</th><th>금액</th></tr></thead>
@@ -293,7 +294,7 @@ footer a{background:var(--paper);border:1px solid var(--line);border-radius:999p
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const won=n=>n.toLocaleString('ko-KR');
-const bars=[['정가',80000,''],['투숙객 주말 40%',48000,''],['제휴카드 주말 30%',56000,''],['렌탈샵 패키지(장비 같이)',37000,''],['NOL 50%',40000,'best']];
+const bars=[['정가',80000,''],['투숙객 주말 40%',48000,''],['제휴카드 주말 30%',56000,''],['렌탈샵 리프트(장비 · 의류 같이 빌릴 때만)',37000,''],['NOL 50%',40000,'best']];
 document.getElementById('bars').innerHTML=bars.map(([n,v,k])=>`<div class="bar ${k}"><span>${esc(n)}</span><div class="track"><div class="fill" style="width:${v/800}%"></div></div><b>${won(v)}</b></div>`).join('');
 
 const cost=[
